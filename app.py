@@ -9,7 +9,7 @@ le_gender = joblib.load("le_gender.pkl")
 le_seat = joblib.load("le_seat.pkl")
 le_target = joblib.load("le_target.pkl")
 
-st.title("🎓 College Predictor (Rank Based)")
+st.title("College Predictor")
 
 # Inputs
 rank = st.number_input("Enter Rank", min_value=1)
